@@ -14,3 +14,4 @@ Chaque première fois a un tag Git ; le lien ouvre l'image de la console à cet 
 - **Sol 0745** · Première conduite de nuit / First night drive · `m-e1-sol0745-first-night_drive`
 - **Sol 1102** · Première anomalie vue / First anomaly seen · `m-e1-sol1102-first-anomaly`
 - **Sol 2110** · Entrée au stade 4 : SAMPLING / Entered stage 4: SAMPLING · `m-e1-sol2110-first-stage-4`
+- **Sol 2111** · Premier prélèvement / First sample · `m-e1-sol2111-first-sample`
